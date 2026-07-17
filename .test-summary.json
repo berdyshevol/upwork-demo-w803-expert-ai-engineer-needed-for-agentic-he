@@ -1,0 +1,5 @@
+{
+  "total": 8,
+  "passing": 8,
+  "spec_files": ["tests/booking.spec.ts", "tests/byok.spec.ts"]
+}
