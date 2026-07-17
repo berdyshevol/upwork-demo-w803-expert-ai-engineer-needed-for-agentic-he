@@ -1,5 +1,10 @@
 # Agentic Care Scheduler — Booking Assistant Demo
 
+## Live demo
+
+https://upwork-demo-w803-expert-ai-engineer.vercel.app
+
+
 An agentic healthcare chatbot demo: a patient describes a health need in free text, a server-side
 agent classifies it into a specialty, matching doctors with open slots appear, and a validated
 multi-step booking completes inside the chat — with a visible **intake → match → validate → book**
